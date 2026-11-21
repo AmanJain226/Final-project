@@ -145,7 +145,7 @@ public class Main {
   }
   private static void viewBracket() {
     if (roundRobin != null) {
-      enterRoundRobinScore();
+      viewRoundRobin();
       return;
     }
     if (tournament == null) {
