@@ -9,6 +9,9 @@ public class RoundRobin {
     }
     this.players = new ArrayList<>(players);
     this.bestOf = bestOf;
+    for (Player p : this.players) {
+      p.resetRecord();
+    }
     //pairs each player with every player after them in the list, so each pair meets once
     for (int i = 0; i < this.players.size(); i++) {
       for (int j = i + 1; j < this.players.size(); j++) {
