@@ -134,7 +134,7 @@ public class Main {
       } catch (IllegalArgumentException e) {
         System.out.println(e.getMessage());
         //bad match choice, returns to menu
-        if (e.getMessage().startsWith("No such") || e.getMessage().startsWith("That match")) {
+        if (e.getMessage().startsWith("No such ") || e.getMessage().startsWith("That match ")) {
           return;
         }
       }
