@@ -13,7 +13,7 @@ public class EloRating {
   //who already has a strong rating wins, their points go up just a little(less than 16 points possibly)
   //while someone who was at a lower rating who wins gains more points because of the 
   //turnaround(a lot more than 16 points possibly)
-  //Note: didn't have time to mention in the video -> points go up by 16 ONLY IF players
+  //Note: didn't have time to mention in the video -> points go up/down by 16 ONLY IF players
   //have equal chance of winning, otherwise points may vary
   public static void update(Player winner, Player loser) {
     double expectedWin = expectedScore(winner.getRating(), loser.getRating());
